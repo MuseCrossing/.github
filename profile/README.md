@@ -45,7 +45,7 @@ MuseCrossing currently hosts two languages:
 
 ### MuseTag — writing forward
 
-MuseTag lives inside the text.
+[MuseTag](https://github.com/MuseCrossing/MuseTag) lives inside the text.
 
 It lets authors annotate, name, and evolve narrative entities while writing, without interrupting the act itself.
 
@@ -56,7 +56,7 @@ It embraces notes, contradictions, and provisional truths.
 
 ### MuseFlow — thinking around the text
 
-MuseFlow lives beside the text.
+[MuseFlow](https://github.com/MuseCrossing/MuseFlow) lives beside the text.
 
 It describes structure, progression, and relationships between story units.  
 It supports preparation, exploration, and revision.
